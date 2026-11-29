@@ -9,7 +9,7 @@
 
 ---
 
-## One-liner
+## Summary
 
 54 F, newly diagnosed HTN, ACEi-naïve. Orolingual angioedema about 2 h after the 3rd dose of enalapril 5 mg. No urticaria, no wheeze, no hypotension. Airway patent on FNL. Admitted to HDU. Resolved in about 48 h off drug.
 
