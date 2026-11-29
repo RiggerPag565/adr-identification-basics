@@ -10,11 +10,11 @@ This document evaluates each clinical scenario in `patient_cases.md` using the p
 ## Case Analysis: M.C.D. (54/F) — Enalapril-Induced Angioedema
 
 ### 1. Is the Event Drug-Related? (WHO ADR Verification)
-*  **Yes; An acute, painless, non-pitting swelling of the lips, tongue, and floor of the mouth, a rapidly progressive oropharyngeal angioedema causing airway restriction (noxious and unintended), which occurred 2 hours after the third daily dose of enalapril 10 mg tablet (normal use and dose), is an adverse drug reaction.** 
+*  **Yes.** An acute, painless, non-pitting swelling of the lips, tongue, and floor of the mouth, a rapidly progressive oropharyngeal angioedema causing airway restriction (noxious and unintended), which occurred 2 hours after the third daily dose of enalapril 10 mg tablet (normal use and dose), is an adverse drug reaction.** 
 
 ### 2. Suspected Drug vs. Concomitant Medications
-  **Primary Suspected Drugs:** **Enalapril 10 mg tablet** (Angiotensin-Converting Enzyme inhibitor).
-  **Concomitant Medications Ruled Out:**
+*  **Primary Suspected Drugs:** **Enalapril 10 mg tablet** (Angiotensin-Converting Enzyme inhibitor).
+*  **Concomitant Medications Ruled Out:**
     * *Atorvastatin 20 mg tablet* was taken daily for 1 year prior without adverse reactions, and safety was maintained during hospitalization while the angioedema resolved completely.
 
 ### 3. ADR Mechanism, Onset & Severity
