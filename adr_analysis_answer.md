@@ -7,7 +7,7 @@ This document evaluates each clinical scenario in `patient_cases.md` using the p
 
 ---
 
-**Case**: [`patient_case.md`](patient_case.md)
+## Case: [`patient_case.md`](patient_case.md)
 
 ---
 
