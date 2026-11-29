@@ -35,8 +35,8 @@ Under **DOH Administrative Order No. 2011-0009**, suspected ADRs and serious med
 All patient initials, ages, dates, and facility details in `patient_cases.md` are anonymized educational adaptations based on textbook safety archetypes in compliance with patient confidentiality standards.
 
 ## References
-1. Wachter RM, Gupta K. *Understanding Patient Safety*. 3rd ed. New York, NY: McGraw-Hill Education; 2018. (Chapter 1: The Nature and Frequency of Errors and Adverse Events; Chapter 4: Medication Errors).
-2. Department of Health (Philippines). *Administrative Order No. 2011-0009: National Policy and Program on Pharmacovigilance*. Manila: DOH; 2011.
-3. Food and Drug Administration (FDA) Philippines. *Guidelines on Pharmacovigilance and Suspected Adverse Drug Reaction (ADR) Reporting*. Muntinlupa City: Center for Drug Regulation and Research.
-4. World Health Organization – Uppsala Monitoring Centre (WHO-UMC). *The Use of the WHO-UMC System for Standardised Case Causality Assessment*.
-5. Naranjo CA, Busto U, Sellers EM, et al. A method for estimating the probability of adverse drug reactions. *Clin Pharmacol Ther*. 1981;30(2):239–245.
+1. Department of Health (Philippines). *Administrative Order No. 2011-0009: National Policy and Program on Pharmacovigilance*. Manila: DOH; 2011.
+2. Food and Drug Administration (FDA) Philippines. *Guidelines on Pharmacovigilance and Suspected Adverse Drug Reaction (ADR) Reporting*. Muntinlupa City: Center for Drug Regulation and Research.
+3.  Naranjo CA, Busto U, Sellers EM, et al. A method for estimating the probability of adverse drug reactions. *Clin Pharmacol Ther*. 1981;30(2):239–245.
+4.  Wachter RM, Gupta K. *Understanding Patient Safety*. 3rd ed. New York, NY: McGraw-Hill Education; 2018. (Chapter 1: The Nature and Frequency of Errors and Adverse Events; Chapter 4: Medication Errors).
+5.  World Health Organization – Uppsala Monitoring Centre (WHO-UMC). *The Use of the WHO-UMC System for Standardised Case Causality Assessment*.
