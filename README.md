@@ -1,4 +1,4 @@
-# Task 2: Adverse Drug Reaction (ADR) Identification Basics
+# Task 1: Adverse Drug Reaction (ADR) Identification Basics
 
 **Intern:** Samuel Enrique C. Patoc  
 **Program:** VirtualWorks Pharmacovigilance Internship  
