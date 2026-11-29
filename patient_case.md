@@ -17,6 +17,6 @@
   
 ---
 
-**Case Answer: [`adr_analysis_answer.md`](adr_analysis_answer.md)
+**Case Answer**: [`adr_analysis_answer.md`](adr_analysis_answer.md)
 
 ---
