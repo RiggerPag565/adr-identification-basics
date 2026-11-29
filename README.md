@@ -7,8 +7,8 @@
 This repository contains my original practical output for **Task 1: ADR Identification Basics**. The clinical scenarios in `patient_cases.md` are adapted directly from the core medication safety cases and error archetypes presented in Wachter and Gupta's ***Understanding Patient Safety* (3rd ed., Chapters 1 and 4)**, contextualized within **Philippine clinical and regulatory practice** (DOH Administrative Order No. 2011-0009 and FDA Philippines Center for Drug Regulation and Research – Pharmacovigilance Section).
 
 ## Repository Structure
-* `README.md` – Project overview, textbook & regulatory methodology, and academic references.
-* `patient_cases.md` – Four anonymized clinical scenarios modeled on Wachter & Gupta's *Understanding Patient Safety* (Chapters 1 & 4).
+* [`README.md`](README.md) – Project overview, textbook & regulatory methodology, and academic references.
+* [`patient_cases.md`](patient_case.md) – Four anonymized clinical scenarios modeled on Wachter & Gupta's *Understanding Patient Safety* (Chapters 1 & 4).
 * [`adr_analysis_answers.md`](adr_analysis_answers.md) – Complete step-by-step ADR and patient safety evaluations, suspected vs. concomitant drug differentiation, causality scoring, NCC MERP harm grading, and Philippine FDA reporting summaries.
 
 ## Analytical Frameworks Applied
