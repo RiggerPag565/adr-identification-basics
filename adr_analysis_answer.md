@@ -1,89 +1,102 @@
-# ADR Identification & Causality Analysis (Answers)
+# ADR Identification & Causality Analysis
 
-**Intern:** Samuel Enrique C. Patoc
-**Program:** VirtualWorks Pharmacovigilance Internship
-**Case:** [`patient_case.md`](patient_case.md), M.C.D. (54/F, 61 kg), enalapril-associated angioedema
+**Prepared by:** Samuel Enrique C. Patoc, Pharmacovigilance Intern, VirtualWorks Pharmacovigilance Internship
+**Submitted for review by:** PV Associate / Supervisor
+**Case:** [`patient_case.md`](patient_case.md), M.C.D. (54/F, 61 kg), suspected enalapril-associated angioedema
 
-> ⚠️ Simulated training case. Framework references: Wachter & Gupta, *Understanding Patient Safety* (3rd ed.), plus WHO-UMC, Naranjo, ICH E2A/E2D and the Schumock-Thornton and Hartwig scales. Confirm figure and table numbers against your own copy of the book.
+> ⚠️ Simulated training case. All details are fictional.
+
+**References I used:** WHO definition of an ADR; WHO-UMC and Naranjo causality methods; ICH E2A (seriousness) and E2D (post-marketing reporting); Schumock-Thornton (preventability); Hartwig (severity); and Wachter & Gupta, *Understanding Patient Safety* (3rd ed.) for the patient-safety framing.
 
 ---
 
-## 1. ADR Identification
+## 1. Is this an ADR?
 
-**Suspected ADR: angioedema (lip, tongue and floor-of-mouth swelling) following enalapril.**
+I classified the event as a **suspected ADR: angioedema of the lips, tongue and floor of the mouth after enalapril.**
 
-This meets the WHO definition of an adverse drug reaction: a noxious and unintended response to a drug at doses normally used in humans. Enalapril 5 mg is the label starting dose, taken as prescribed, for an approved indication. Until causality is assessed, the event is recorded as a **suspected** ADR.
+I checked it against the WHO definition (a noxious, unintended response at doses normally used in humans):
+- The swelling is noxious (it threatened the airway and needed hospital care).
+- It is unintended.
+- The dose was the label starting dose (enalapril 5 mg), taken as prescribed, for an approved indication.
 
-| Item | Entry |
+I am calling it *suspected* until the causality assessment in Section 6 is done.
+
+| Item | My entry |
 | :--- | :--- |
-| MedDRA PT (primary) | **Angioedema** |
-| Symptom terms (optional) | Lip swelling; Swollen tongue; Dysphagia; Dysphonia |
+| MedDRA PT | **Angioedema** (I would also code Lip swelling, Swollen tongue, Dysphagia and Dysphonia only if the workflow codes symptoms separately) |
 | Onset | 12-Nov-2026, about 10:00 |
-| Time to onset | About 50 hours after the first dose (third dose, 2 hours after it) |
-| Reporter type | Healthcare professional (spontaneous report) |
-| Product status | Marketed drug, so this is **not** a SUSAR |
+| Time to onset | About 50 hours after the first dose; 2 hours after the third dose |
+| Report type | Spontaneous report from a healthcare professional |
+| Product status | Marketed drug, so not a SUSAR |
 
-Check the PT and SOC in your licensed MedDRA browser and record the version used.
+I still need to confirm the PT and SOC in the MedDRA browser and note the version.
 
-## 2. Suspect vs. Concomitant Drug
+## 2. Which drug is the suspect?
 
-| Drug | Role | Reasoning |
+| Drug | My classification | Why |
 | :--- | :--- | :--- |
-| **Enalapril 5 mg PO OD** | **Suspect** | Started 2 days before onset. ACE inhibitors are a well-known cause of angioedema. Resolved after withdrawal. |
-| Atorvastatin 20 mg PO HS | Concomitant, **unlikely** | Taken for 1 year without any reaction, no change in dose, and no new interaction. Angioedema with statins is very rare. |
+| **Enalapril 5 mg PO OD** | **Suspect** | Started 2 days before onset. ACE inhibitors are a well-known cause of angioedema. The swelling resolved after the drug was stopped. |
+| Atorvastatin 20 mg PO HS | Concomitant, **unlikely** | She took it for 1 year with no reaction and no change in dose. Statin angioedema is very rare. |
 
-No other possible triggers were found: no ARB, NSAID, DPP-4 inhibitor, sacubitril/valsartan, mTOR inhibitor, herbal product or OTC medicine, and no new food or allergen exposure.
+In my first draft I wrote that atorvastatin was "ruled out" because it was continued during the admission. I corrected that, because continuing it does not show it is safe (the improvement is evidence about enalapril). The reasons above are the correct ones, and "ruled out" is too strong, so I used "unlikely".
 
-## 3. Alternative Causes Considered
+I also checked the history for other possible triggers (ARBs, NSAIDs, DPP-4 inhibitors, sacubitril/valsartan, mTOR inhibitors, herbals, OTC drugs, new foods, seafood) and found none documented.
 
-| Alternative | For / against |
+## 3. What else could explain it?
+
+| Alternative | My assessment |
 | :--- | :--- |
-| Allergic (histaminergic) angioedema or anaphylaxis | **Against:** no urticaria, itching, wheeze or hypotension, no known allergy, and **no response to epinephrine, antihistamine or steroid** |
-| Hereditary angioedema (C1-inhibitor deficiency) | **Against:** no family history, no prior attacks, and **normal C4 during the attack** (C4 is usually low in an attack). The C1-inhibitor assay was not done, so it is not excluded. |
-| Acquired C1-inhibitor deficiency | **Unlikely:** no lymphoproliferative disease or autoimmune history. Refer to allergy-immunology if it recurs off the ACE inhibitor. |
-| Other drug triggers | None identified (see Section 2) |
-| Infection, trauma, dental procedure | None documented |
+| Allergic angioedema or anaphylaxis | Unlikely. No urticaria, itching, wheeze or hypotension, no known allergy, and no response to epinephrine, antihistamine or steroid. |
+| Hereditary angioedema | Unlikely. No family history, no prior attacks, and C4 was normal during the attack (it is usually low). The C1-inhibitor assay was not available, so I cannot fully exclude it. |
+| Acquired C1-inhibitor deficiency | Unlikely. No lymphoproliferative or autoimmune history. |
+| Another drug | None identified. |
+| Infection, trauma, dental procedure | None documented. |
 
-## 4. Mechanism, Onset and Course
+## 4. Mechanism, onset and course
 
-- **Mechanism:** ACE (kininase II) breaks down bradykinin and substance P. Inhibiting it lets bradykinin accumulate, which increases vascular permeability and causes submucosal swelling **without histamine-mediated urticaria or itching**. This explains the lack of response to epinephrine, antihistamines and steroids.
-- **Classification:** **Type A (augmented, mechanism-based class effect)** occurring in a susceptible minority. Reduced activity of other bradykinin-degrading enzymes has been proposed as the susceptibility factor. Some textbooks call it "Type B-like" because it is rare and not dose-related in the usual sense. Pick one classification and state the reasoning.
-- **Time to onset:** about 50 hours after the first dose, which is within the usual first-weeks window. Onset can also occur years later, so a late onset would not exclude the drug.
-- **Time-of-onset terms:** latent relative to starting therapy (> 2 days), subacute relative to the dose (2 hours; 1–24 h window).
-- **Course:** peak within hours, slow improvement, full resolution by about 48 hours. This is typical, since bradykinin angioedema often takes 24–72 hours.
+- **Mechanism:** ACE (kininase II) degrades bradykinin and substance P. Enalapril blocks it, so bradykinin accumulates, vessels become more permeable, and tissue swells without hives or itching. This also explains why epinephrine, antihistamine and steroid did not help.
+- **Classification:** I classified it as **Type A (augmented, mechanism-based class effect)** in a susceptible minority. I know some sources call it "Type B-like" because it is rare and not dose-related in the usual sense, so I would like my reviewer's view on this.
+- **Time of onset:** latent relative to starting therapy (more than 2 days), subacute relative to the dose (2 hours). I also noted that ACE inhibitor angioedema can start years after the first dose, so a late onset would not exclude the drug.
+- **Course:** it peaked within hours and resolved fully in about 48 hours.
 
-## 5. Seriousness, Severity, Expectedness and Outcome
+## 5. Seriousness, severity, expectedness, outcome
 
-**Seriousness (ICH E2A criteria)**
+**Seriousness (ICH E2A)**
 
-| Criterion | Met? | Basis |
+| Criterion | My answer | Basis |
 | :--- | :--- | :--- |
 | Death | No | |
 | Life-threatening | **No, as documented** | No stridor, SpO₂ 96%, vocal cords mobile, airway patent, no airway intervention |
-| Hospitalization | **Yes** | HDU admission 12–14-Nov (the ADR was the reason for admission) |
+| Hospitalization | **Yes** | HDU admission 12–14-Nov. The ADR was the reason for admission. |
 | Disability / incapacity | No | |
 | Congenital anomaly | No | |
-| **Medically important event** | **Yes** | Angioedema is generally on the EMA important medical event list (verify the current version) |
+| Medically important event | **Yes** | Angioedema is generally on the EMA important medical event list (I need to verify the current version) |
 
-Result: **serious** (hospitalization and medically important event). "Potential airway compromise" is not a seriousness criterion on its own.
+**Result: serious** (hospitalization and medically important event).
 
-Because the tongue base and supraglottis were swollen, a reviewer could argue for life-threatening. Request the treating physician's assessment in follow-up instead of downgrading or upgrading it yourself.
+My first draft justified seriousness by "potential airway compromise". I corrected this, because a potential risk is not a seriousness criterion on its own.
 
-**Severity:** moderate to severe (tongue and floor-of-mouth involvement with dysphagia and dysphonia). Keep severity separate from seriousness.
+The tongue base and supraglottis were swollen, so a reviewer could argue it was life-threatening. I did not decide that myself. I would ask the treating physician for their assessment in follow-up.
 
-**Expectedness:** **Expected (listed).** Angioedema is a labeled ADR of enalapril, so no SUSAR or product-specific signal is raised by this single case.
+**Severity:** moderate to severe (tongue and floor-of-mouth swelling, dysphagia, dysphonia). I kept this separate from seriousness, since my first draft mixed the two.
 
-**Outcome:** Recovered / resolved on 14-Nov-2026.
+**Expectedness:** **Expected (listed).** Angioedema is a labeled reaction of enalapril, so this single case does not raise a SUSAR or a new safety signal.
 
-**Action taken with suspect drug:** Drug withdrawn.
+**Outcome:** Recovered on 14-Nov-2026.
 
-**Dechallenge:** Positive. Resolution followed withdrawal over about 48 hours. This is not confounded by treatment, because epinephrine, antihistamine and steroid produced no change.
+**Action taken:** Drug withdrawn.
 
-**Rechallenge:** Not done, and **contraindicated**.
+**Dechallenge:** Positive. It resolved after withdrawal. Treatment did not confound this, because epinephrine, antihistamine and steroid produced no change.
 
-## 6. Causality Assessment
+**Rechallenge:** Not done, and it is contraindicated.
 
-> Bradford Hill criteria are epidemiological criteria for judging a *population-level* association. They are not used for individual case causality, so this version leaves them out.
+## 6. Causality
+
+### Methods I used
+
+I used **WHO-UMC as the primary category** and **Naranjo as a cross-check**. Naranjo was designed for individual cases in routine care, so it suits this case. It would not be the main method in a clinical trial, where the investigator's and sponsor's "reasonable possibility" judgment is the regulatory standard.
+
+My first draft also listed Bradford Hill criteria. I removed them, because they judge population-level associations and are not used for individual case causality.
 
 ### WHO-UMC: **Probable / Likely**
 
@@ -92,62 +105,60 @@ Because the tongue base and supraglottis were swollen, a reviewer could argue fo
 - Response to withdrawal is clinically reasonable
 - Rechallenge not required
 
-Why not **Certain**: no rechallenge (contraindicated) and the C1-inhibitor assay was unavailable, so hereditary and acquired angioedema are not fully excluded. Why not **Possible**: the alternative causes were reasonably excluded and the drug is a known cause.
+I did not choose **Certain** because there was no rechallenge (it is contraindicated) and the C1-inhibitor assay was unavailable, so hereditary and acquired angioedema are not fully excluded. I did not choose **Possible** because the alternatives were reasonably excluded and the drug is a known cause.
 
 ### Naranjo: **+7 (Probable)**
 
-| # | Question | Answer | Score |
+| # | Question | My answer | Score |
 | :-- | :--- | :--- | :--: |
-| 1 | Previous conclusive reports of this reaction? | Yes (labeled, well established) | +1 |
-| 2 | Event appeared after the drug was given? | Yes | +2 |
+| 1 | Previous conclusive reports? | Yes (labeled, well established) | +1 |
+| 2 | Event after the drug was given? | Yes | +2 |
 | 3 | Improved when the drug was stopped? | Yes | +1 |
 | 4 | Reappeared on readministration? | Not done | 0 |
-| 5 | Alternative causes that could on their own explain it? | No (normal C4 in attack, no other trigger, no allergen) | +2 |
+| 5 | Alternative causes that could explain it alone? | No (normal C4 in attack, no other trigger, no allergen) | +2 |
 | 6 | Reaction on placebo? | Not done | 0 |
 | 7 | Toxic drug concentration? | Not measured | 0 |
-| 8 | Dose-response relationship? | Not assessable | 0 |
-| 9 | Similar reaction to the same or similar drug before? | No (first ACE inhibitor exposure) | 0 |
-| 10 | Confirmed by objective evidence? | Yes (clinician exam, laryngoscopy) | +1 |
+| 8 | Dose-response? | Not assessable | 0 |
+| 9 | Similar reaction to same or similar drug before? | No (first ACE inhibitor exposure) | 0 |
+| 10 | Objective confirmation? | Yes (clinician exam, laryngoscopy) | +1 |
 | | **Total** | | **+7** |
 
-Sensitivity check: if Q5 is scored "Don't know" (because the C1-inhibitor assay was not done), the total is **+5**, which is still Probable (5–8).
+**Where I am least certain:** Q5. Because the C1-inhibitor assay was not done, "Don't know" is arguable. Scoring Q5 as 0 gives **+5**, which is still Probable (5–8), so my conclusion does not change.
 
-## 7. Preventability and Patient-Safety Classification
+## 7. Preventability and harm
 
-**Preventability (Schumock-Thornton): Not preventable.**
-- Enalapril was an appropriate class for the indication and was dosed at the label starting dose.
-- No history of ACE inhibitor intolerance or angioedema.
-- No interacting drug.
-- No monitoring or prescribing error.
+**Preventability (Schumock-Thornton): not preventable.**
+- Enalapril was an appropriate class for the indication.
+- It was given at the label starting dose.
+- She had no history of ACE inhibitor intolerance or angioedema.
+- There was no interacting drug and no prescribing or monitoring error.
 
-**Harm scale: use Hartwig severity, not NCC MERP.**
-- The NCC MERP index categorizes harm from medication *errors*. There was no error here, so it does not apply.
-- **Hartwig Level 4** (moderate): the drug was stopped, treatment was needed, and the ADR was the reason for admission. It becomes **Level 5** only if your hospital counts HDU as intensive care.
+**Harm scale:** my first draft used NCC MERP Category F. I removed it, because that index grades harm from medication *errors* and there was no error here. I used the **Hartwig severity scale** instead: **Level 4 (moderate)**, because the drug was stopped, treatment was needed, and the ADR was the reason for admission. It would be Level 5 only if the hospital counts HDU as intensive care.
 
-**IHI Global Trigger Tool clues:** abrupt medication stop; diphenhydramine use. Check these against the tool's current trigger list.
+**IHI Global Trigger Tool clues:** abrupt medication stop; diphenhydramine use. I need to check these against the tool's current trigger list.
 
-**Systems safeguards used:**
+**Safeguards documented:**
 - Chart alert for ACE inhibitor angioedema
-- Patient wallet card
+- Wallet card
 - Allergy-immunology referral
 - Return precautions
 
-Label it as a drug **intolerance / ADR (non-allergic)** rather than an "allergy", so the mechanism is recorded correctly.
+I would record this as a drug **intolerance / ADR (non-allergic)** rather than an "allergy", so the mechanism is recorded correctly.
 
-## 8. Notes on Realism for Philippine Practice
+## 8. Notes on how realistic the case is for the Philippines
 
-- **Choice of drug:** An ACE inhibitor is a legitimate first-line option, and generic enalapril is cheap and widely available. However, the 2020 Philippine hypertension CPG was adapted from the 2017 ACC/AHA guideline, and a Philippine journal article says that single-pill combinations are endorsed for stage 2 hypertension. The case therefore sets BP at about 142/88 (under 20/10 mmHg above goal) so that single-drug therapy fits. Many Philippine primary-care protocols start with amlodipine or losartan.
-- **ACE inhibitor intolerance in Asians:** cough is the more common reason to switch than angioedema, which is rare (well under 1%).
-- **ED care:** Steroid, antihistamine and epinephrine are commonly given because allergic angioedema cannot be excluded at the door. They are not expected to work for bradykinin angioedema. Airway protection is what matters. Icatibant, C1-inhibitor concentrate and plasma are off-label options with limited availability in the country.
-- **Alternatives after ACE inhibitor angioedema:** a calcium channel blocker (as used here) or a thiazide-type diuretic. An ARB has a small but real cross-reaction risk and is considered only with specialist advice.
+- **Drug choice:** An ACE inhibitor is a valid first-line option, and generic enalapril is cheap and widely available. The 2020 Philippine hypertension CPG was adapted from the 2017 ACC/AHA guideline, and a Philippine journal article says single-pill combinations are endorsed for stage 2 hypertension. For that reason the case uses a BP of about 142/88 (under 20/10 mmHg above goal), which makes single-drug therapy reasonable. Many Philippine primary-care protocols start with amlodipine or losartan.
+- **ED care:** Epinephrine, antihistamine and steroid are commonly given because allergic angioedema cannot be excluded at presentation. They are not expected to work in bradykinin angioedema. Airway protection is what matters. Icatibant and C1-inhibitor concentrate are off-label options with limited local availability.
+- **Next antihypertensive:** a calcium channel blocker (used here) or a thiazide-type diuretic. An ARB carries a small but real cross-reaction risk and should be considered only with specialist advice.
 
-## 9. Reporting and Follow-up
+## 9. Reporting and follow-up
 
-- **Route:** spontaneous report from a healthcare professional. For a marketing authorization holder (MAH), a serious ADR report is generally due within **15 calendar days** of receipt (ICH E2D). Confirm the current FDA Philippines requirements and report format with your Regulatory Affairs lead.
-- **Valid report check:** identifiable patient (initials, age, sex), identifiable reporter, suspect drug and adverse event are all present.
-- **Request in follow-up:**
+- **Valid report:** I confirmed the four minimum elements: identifiable patient (initials, age, sex), identifiable reporter, suspect drug and adverse event.
+- **Route:** a spontaneous report from a healthcare professional. For a marketing authorization holder, a serious ADR is generally due within **15 calendar days** of receipt (ICH E2D). I still need to confirm the current FDA Philippines requirements with my supervisor.
+- **Follow-up I would request from the reporter:**
   - Batch/lot number and manufacturer of the enalapril
-  - The treating physician's assessment of life-threatening vs. not
-  - C1-inhibitor results if later available
+  - The treating physician's assessment of whether it was life-threatening
+  - C1-inhibitor result if it becomes available
   - Outcome of the allergy-immunology referral
   - Any recurrence off the ACE inhibitor
+  
