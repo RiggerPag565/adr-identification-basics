@@ -94,9 +94,9 @@ The tongue base and supraglottis were swollen, so a reviewer could argue it was 
 
 ### Methods I used
 
-I used **WHO-UMC as the primary category** and **Naranjo as a cross-check**. Naranjo was designed for individual cases in routine care, so it suits this case. It would not be the main method in a clinical trial, where the investigator's and sponsor's "reasonable possibility" judgment is the regulatory standard.
+I used **WHO-UMC as the primary category** and **Naranjo as a cross-check**. Naranjo was designed for individual cases in routine care, so it suits this case.
 
-My first draft also listed Bradford Hill criteria. I removed them, because they judge population-level associations and are not used for individual case causality.
+My first draft also listed Bradford Hill criteria. I removed them because they judge population-level associations and are not used for individual case causality.
 
 ### WHO-UMC: **Probable / Likely**
 
