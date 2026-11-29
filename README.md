@@ -9,7 +9,7 @@ This repository contains my original practical output for **Task 1: ADR Identifi
 ## Repository Structure
 * `README.md` – Project overview, textbook & regulatory methodology, and academic references.
 * `patient_cases.md` – Four anonymized clinical scenarios modeled on Wachter & Gupta's *Understanding Patient Safety* (Chapters 1 & 4).
-* `adr_analysis_answers.md` – Complete step-by-step ADR and patient safety evaluations, suspected vs. concomitant drug differentiation, causality scoring, NCC MERP harm grading, and Philippine FDA reporting summaries.
+* [`adr_analysis_answers.md`](adr_analysis_answers.md) – Complete step-by-step ADR and patient safety evaluations, suspected vs. concomitant drug differentiation, causality scoring, NCC MERP harm grading, and Philippine FDA reporting summaries.
 
 ## Analytical Frameworks Applied
 
