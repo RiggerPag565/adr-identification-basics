@@ -19,7 +19,7 @@ This document evaluates each clinical scenario in `patient_cases.md` using the p
 
 ### 3. ADR Mechanism, Onset & Severity
 *  **ADR Mechanism:** **Pharmacological / Biochemical Idiosyncratic Toxicity (Bradykinin-Mediated)** ACE (also known as kininase II) is responsible for degrading bradykinin and substance P. By inhibiting ACE, Enalapril causes localized accumulation of bradykinin, which increases vascular permeability and induces rapid submucosal and subcutaneous fluid extravasation (angioedema) without histamine-mediated urticaria or pruritus.
-*  **Time of Onset:**  Latent relative to therapy initiation (Day 3 of treatment, $>2\text{ days}$ from first dose), and Subacute relative to the triggering morning dose ($2\text{ hours}$ post-ingestion, within the $60\text{ minutes to }24\text{ hours}$ window).
+*  **Time of Onset:**  Latent relative to therapy initiation (Day 3 of treatment, 2 days from first dose), and Subacute relative to the triggering morning dose 2 hours post-ingestion, within the 60-minute to 24-hour window).
 *  **Severity:** Serious adverse Event (SAE) due to potential airway compromise involving the tongue and floor of the mouth, which required emergency intervention and overnight inpatient admission.
 
 ### 4. Patient Safety & Harm Classification
