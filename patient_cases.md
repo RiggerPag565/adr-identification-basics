@@ -1,15 +1,18 @@
 # Patient Case Scenarios: ADR Identification Basics
 
-> **Note:** All cases below are synthetic clinical scenarios designed for pharmacovigilance training. Patient identifiers are restricted to initials, age, sex, and weight in accordance with standard ADR reporting confidentiality rules.
+> **Note:** The case below is a synthetic clinical scenario designed for pharmacovigilance training. Patient identifiers are restricted to initials, age, sex, and weight in accordance with standard ADR reporting confidentiality rules. It is partially based on cases from the book "Understanding Patient Safety," 3rd Edition, by Robert M. Wachter and Kiran Gupta.
 
 ---
 
-## Case 1: Outpatient Antihypertensive Therapy in Quezon City
-* **Patient Initials:** R.M.D. | **Age/Sex:** 62-year-old Male | **Weight:** 68 kg
-* **Setting:** Barangay Health Center / Outpatient Follow-Up
-* **Chief Complaint:** Severe dizziness, lightheadedness, and near-syncope upon standing.
+## Case 1: Outpatient Anticoagulant–Antiarrhythmic Interaction (Reference Archetype: Chapter 4 Drug–Drug Interaction & Monitoring Failure)
+* **Patient Initials:** E.V.R. | **Age/Sex:** 68-year-old Male | **Weight:** 65 kg
+* **Setting:** Cardiology Outpatient Clinic & Emergency Department, Quezon City
+* **Chief Complaint:** Black tarry stools (melena), dizziness, and gum bleeding.
 * **Clinical & Medication Timeline:**
-  * **Day 1 (Nov 2, 2026):** Diagnosed with Stage 2 Hypertension (BP 168/102 mmHg) and Type 2 Diabetes Mellitus. Started on **Metformin 500 mg tablet** PO twice daily with meals and **Losartan 50 mg tablet** PO once daily.
-  * **Day 14 (Nov 16, 2026):** Follow-up BP remained elevated at 154/94 mmHg. Physician added **Nifedipine 30 mg extended-release tablet** PO once daily in the morning. Patient also self-medicated with **Lagundi (*Vitex negundo*) 600 mg tablet** PO three times daily for mild dry cough starting Day 12.
-  * **Day 15 (Nov 17, 2026, ~3 hours after morning doses):** Patient experienced sudden facial flushing, throbbing headache, palpitations, and severe dizziness when standing up. Clinic BP measured **82/50 mmHg**; heart rate **108 bpm**. No rash, wheezing, or angioedema noted.
-  * **Action Taken (Dechallenge):** Nifedipine was withheld immediately; patient was placed in supine position and given oral hydration. Metformin and Losartan were continued. Within 18 hours, BP stabilized at 124/78 mmHg and symptoms resolved completely. Nifedipine was not restarted.
+  * **Baseline (Months 1–6):** Maintained on **Warfarin 5 mg tablet** PO once daily for chronic atrial fibrillation with stable therapeutic INR values (2.2–2.6) and **Metoprolol tartrate 50 mg tablet** PO twice daily.
+  * **Day 1 (Nov 3, 2026):** Seen at an outpatient clinic for symptomatic paroxysmal atrial fibrillation palpitations. Physician initiated **Amiodarone 200 mg tablet** PO three times daily (loading regimen) without reducing the baseline Warfarin dose or scheduling an early follow-up INR check.
+  * **Day 10 (Nov 12, 2026):** Patient presented to the Emergency Department with progressive weakness, gingival oozing, and two episodes of melena.
+  * **Laboratory Findings:** INR markedly elevated at **8.4** (baseline 2.4); hemoglobin dropped from **13.5 g/dL** to **9.8 g/dL**; BP 96/60 mmHg, HR 104 bpm.
+  * **Action Taken (Dechallenge & Rescue):** Both Warfarin and Amiodarone were abruptly withheld. The patient was admitted and given intravenous **Vitamin K (phytonadione) 5 mg** and packed red blood cells. INR decreased to 1.9 over 48 hours and bleeding resolved.
+ 
+  ---
