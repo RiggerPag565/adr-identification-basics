@@ -14,5 +14,9 @@
   * **Day 3 (Nov 12, 2026, 2 hours after morning Enalapril dose):** Patient noticed tingling and painless swelling of her upper and lower lips that rapidly progressed to tongue enlargement and mild dysphagia. No urticaria or pruritus was present.
   * **Emergency Evaluation:** BP 148/90 mmHg, HR 96 bpm, SpO2 96% on room air; marked non-pitting lip and anterior tongue edema without stridor.
   * **Action Taken (Dechallenge & Rescue):** Enalapril was permanently discontinued; Atorvastatin was continued. Patient received IV methylprednisolone, diphenhydramine, and close airway monitoring in the hospital overnight. Swelling subsided within 24 hours, and she was discharged the next day with a documented ACE inhibitor contraindication.
+  
+---
+
+**Case Answer: [`adr_analysis_answer.md`](adr_analysis_answer.md)
 
 ---
