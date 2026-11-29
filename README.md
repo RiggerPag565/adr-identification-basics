@@ -1,28 +1,42 @@
-# Task 1: Adverse Drug Reaction (ADR) Identification Basics
+# Task 2: Adverse Drug Reaction (ADR) Identification Basics
+
+**Intern:** Samuel Enrique C. Patoc  
+**Program:** VirtualWorks Pharmacovigilance Internship  
 
 ## Overview
-This repository contains my original practical output for **Task 1: ADR Identification Basics** under the VirtualWorks Pharmacovigilance Track. It applies core pharmacovigilance principles—ADR classification, onset and severity grading, causality assessment (Bradford Hill criteria, WHO-UMC scale, and Naranjo Algorithm), and regulatory reporting—to synthetic clinical scenarios contextualized within **Philippine clinical and regulatory practice** (Department of Health Administrative Order No. 2011-0009 and FDA Philippines Center for Drug Regulation and Research – Pharmacovigilance Section).
+This repository contains my original practical output for **Task 1: ADR Identification Basics**. The clinical scenarios in `patient_cases.md` are adapted directly from the core medication safety cases and error archetypes presented in Wachter and Gupta's ***Understanding Patient Safety* (3rd ed., Chapters 1 and 4)**, contextualized within **Philippine clinical and regulatory practice** (DOH Administrative Order No. 2011-0009 and FDA Philippines Center for Drug Regulation and Research – Pharmacovigilance Section).
 
 ## Repository Structure
-* `README.md` – Project overview, methodology, and theoretical framework summary.
-* `patient_cases.md` – Four anonymized, synthetic patient case scenarios reflecting common clinical presentations in the Philippines (outpatient and inpatient settings).
-* `adr_analysis_answers.md` – Complete step-by-step ADR evaluations, suspected vs. concomitant drug differentiation, causality scoring, and Philippine FDA Suspected ADR Report summaries.
+* `README.md` – Project overview, textbook & regulatory methodology, and academic references.
+* `patient_cases.md` – Four anonymized clinical scenarios modeled on Wachter & Gupta's *Understanding Patient Safety* (Chapters 1 & 4).
+* `adr_analysis_answers.md` – Complete step-by-step ADR and patient safety evaluations, suspected vs. concomitant drug differentiation, causality scoring, NCC MERP harm grading, and Philippine FDA reporting summaries.
 
-## Theoretical & Regulatory Framework Applied
-1. **ADR Mechanism & Classification:**
-   * **Pharmacological Toxicity (Type A):** Augmented, dose-dependent, and predictable from the drug's mechanism of action (e.g., excessive calcium channel blockade causing severe hypotension).
-   * **Pathological Toxicity:** Direct organ/tissue damage caused by toxic drug metabolites (e.g., NAPQI-mediated hepatotoxicity from paracetamol when glutathione stores are depleted).
-   * **Allergic / Hypersensitivity Reactions (Types I–IV):** Immune-mediated reactions requiring prior sensitization (Type I IgE-mediated immediate; Type II IgG/IgM cytolytic; Type III immune-complex/Arthus; Type IV T-cell/macrophage delayed).
-   * **Pharmacogenetic Variations:** Genetic differences in metabolizing enzymes or red blood cell enzymes altering drug response (e.g., primaquine-induced hemolysis in G6PD-deficient individuals).
-   * **Teratogenicity:** Drug-induced fetal malformations or developmental harm across gestational windows (especially days 18–55 of organogenesis; FDA pregnancy risk categories A, B, C, D, and X).
-2. **Time of Onset & Severity Grading:**
-   * **Onset:** *Acute* (<60 minutes), *Subacute* (60 minutes to 24 hours), or *Latent* (>2 days).
-   * **Severity:** *Minor* (no treatment/antidote or prolonged stay required), *Moderate* (requires therapy change, treatment, or ≥1 day prolonged hospitalization), *Severe* (life-threatening, permanent damage, or intensive care required), or *Lethal* (directly or indirectly contributes to death).
-3. **Causality Assessment Tools:**
-   * **Bradford Hill Criteria:** Temporal relationship, biological plausibility, dose-response (dechallenge), and consistency (rechallenge).
-   * **WHO-UMC Causality Scale & Naranjo Algorithm:** Structured probability grading (*Certain/Definite*, *Probable*, *Possible*, *Unlikely*).
-4. **Philippine Regulatory Reporting Context:**
-   * Under **DOH Administrative Order No. 2011-0009**, suspected ADRs are submitted to the **FDA Philippines Pharmacovigilance Section** (via the FDA eReporting system, VigiMobile app, or `pharmacovigilance@fda.gov.ph`) for coding into **VigiFlow** and global sharing via **VigiBase**.
+## Analytical Frameworks Applied
+
+### 1. Patient Safety & Medication Harm Frameworks (*Understanding Patient Safety*, 3rd ed.)
+* **Nonpreventable ADRs vs. Preventable Adverse Drug Events (Chapter 1):** Distinguishing unavoidable drug reactions occurring despite appropriate prescribing (e.g., first-time ACE inhibitor angioedema) from preventable ADEs driven by drug–drug interaction oversight, look-alike/sound-alike (LASA) confusion, or dangerous abbreviations.
+* **IHI Global Trigger Tool Clues (Chapter 1, Table 1-2):** Identifying chart "triggers" signaling an adverse drug event—specifically **abrupt medication stop**, **Vitamin K** administration, **Naloxone** rescue, and **50% Dextrose (D50W)** administration.
+* **NCC MERP Harm Categorization (Chapter 1, Figure 1-2):** Grading clinical outcomes on the National Coordinating Council for Medication Error Reporting and Prevention (NCC MERP) Index—specifically **Category E** (temporary harm requiring intervention) and **Category F** (temporary harm requiring initial or prolonged hospitalization).
+* **High-Risk Medication Error Archetypes (Chapter 4):**
+  * *Drug–Drug Interaction & Transition-of-Care Monitoring Failure* (Amiodarone + Warfarin).
+  * *Look-Alike / Sound-Alike (LASA) & Potency Confusion* (Morphine vs. Hydromorphone, Table 4-3).
+  * *Dangerous Abbreviations & 10-Fold Dosing Errors* ("10 U" regular insulin misread as "100 units", Table 4-2).
+  * *Conservative Prescribing Principles* (Table 4-4).
+
+### 2. Pharmacovigilance Causality & Classification Frameworks
+* **Mechanistic Classification:** Pharmacological Toxicity (Type A), Hypersensitivity/Idiosyncratic Reactions, and Medication-Error-Related Overdose Toxicity.
+* **Onset & Severity Grading:** Acute (<60 min), Subacute (60 min–24 hr), or Latent (>2 days); Minor, Moderate, Severe (SAE), or Lethal.
+* **Causality Assessment:** Bradford Hill Criteria, WHO-UMC Causality Scale, and the Naranjo Algorithm.
+
+### 3. Philippine Regulatory Reporting Context
+Under **DOH Administrative Order No. 2011-0009**, suspected ADRs and serious medication-related harm events are documented with the four minimum valid elements (identifiable patient initials/demographics, suspected reaction, suspected drug, and identifiable reporter) and submitted to the **FDA Philippines Pharmacovigilance Section** (via FDA eReporting, VigiMobile, or `pharmacovigilance@fda.gov.ph`) for entry into **VigiFlow** and global signal detection via **VigiBase**.
 
 ## Data Privacy Notice
-All patient initials, ages, dates, and batch/lot numbers in `patient_cases.md` are completely synthetic and created solely for educational assessment in compliance with patient confidentiality guidelines.
+All patient initials, ages, dates, and facility details in `patient_cases.md` are anonymized educational adaptations based on textbook safety archetypes in compliance with patient confidentiality standards.
+
+## References
+1. Wachter RM, Gupta K. *Understanding Patient Safety*. 3rd ed. New York, NY: McGraw-Hill Education; 2018. (Chapter 1: The Nature and Frequency of Errors and Adverse Events; Chapter 4: Medication Errors).
+2. Department of Health (Philippines). *Administrative Order No. 2011-0009: National Policy and Program on Pharmacovigilance*. Manila: DOH; 2011.
+3. Food and Drug Administration (FDA) Philippines. *Guidelines on Pharmacovigilance and Suspected Adverse Drug Reaction (ADR) Reporting*. Muntinlupa City: Center for Drug Regulation and Research.
+4. World Health Organization – Uppsala Monitoring Centre (WHO-UMC). *The Use of the WHO-UMC System for Standardised Case Causality Assessment*.
+5. Naranjo CA, Busto U, Sellers EM, et al. A method for estimating the probability of adverse drug reactions. *Clin Pharmacol Ther*. 1981;30(2):239–245.
