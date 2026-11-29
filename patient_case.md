@@ -77,4 +77,3 @@
 ### Outcome
 
 Recovered completely without sequelae on 14-Nov-2026. Hospital stay: 12-Nov to 14-Nov (2 nights).
----
